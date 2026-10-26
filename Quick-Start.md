@@ -1,14 +1,13 @@
 # 快速开始
 
-[返回导航](https://github.com/wide-sky-with-me/ysu_net/wiki/Home) · [桌面测试版](https://github.com/wide-sky-with-me/ysu_net/wiki/Desktop-Client) · [命令行入口](https://github.com/wide-sky-with-me/ysu_net/wiki/CLI-Reference)
+[返回导航](https://github.com/wide-sky-with-me/ysu_net/wiki/Home) · [桌面客户端](https://github.com/wide-sky-with-me/ysu_net/wiki/Desktop-Client) · [命令行入口](https://github.com/wide-sky-with-me/ysu_net/wiki/CLI-Reference)
 
 ## 选择安装方式
 
-- Windows 10 / 11 x64：下载桌面测试版的安装程序或便携 ZIP，见 [桌面测试版](https://github.com/wide-sky-with-me/ysu_net/wiki/Desktop-Client)。
-- Ubuntu 22.04 及更新的 x86_64 桌面：可使用测试版 `.deb` 或压缩包；服务器/无桌面环境使用命令行版。
+- Windows / Linux / macOS 桌面：使用 Tauri 桌面客户端，见 [桌面客户端](https://github.com/wide-sky-with-me/ysu_net/wiki/Desktop-Client)；服务器/无桌面环境使用命令行版。
 - Linux 命令行：需要 Git、uv 和 Python 3.12 及以上；systemd 可选，没有用户总线时可使用前台守护。
 
-当前桌面发布为 [v0.1.0-beta.1](https://github.com/wide-sky-with-me/ysu_net/releases/tag/v0.1.0-beta.1)，不是稳定正式版。安装包来自对应版本的 Assets，不要把仓库的 Source code ZIP 当成安装程序。
+正式桌面安装包来自 [GitHub Releases](https://github.com/wide-sky-with-me/ysu_net/releases/latest) 的 Assets；当前正式版为 0.2.1，开发源码可能使用相同版本号，区别见[发行状态](https://github.com/wide-sky-with-me/ysu_net/blob/main/README.md#发行与候选状态)。不要把 Source code ZIP 当安装程序，也不要用旧 Qt 附件代替 Tauri。需要开发产物时走[独立分支的云端构建](https://github.com/wide-sky-with-me/ysu_net/blob/main/docs/tauri-desktop.md#构建前提)，不在本机编译或运行产品测试。旧安装迁移见[桌面客户端](https://github.com/wide-sky-with-me/ysu_net/wiki/Desktop-Client)。
 
 ## Linux 命令行初次安装
 
@@ -36,4 +35,4 @@ ysu on
 
 ## 最小自检
 
-先做本地诊断，再在校园网中分别检查连接、状态和下线；每次只改变一个条件。桌面版按 [对应版本的测试步骤](https://github.com/wide-sky-with-me/ysu_net/releases/tag/v0.1.0-beta.1) 执行。遇到问题按 [排障页](https://github.com/wide-sky-with-me/ysu_net/wiki/Troubleshooting) 分流，反馈前先 [脱敏](https://github.com/wide-sky-with-me/ysu_net/wiki/Privacy-and-Reporting)。
+先做本地诊断；接入校园网后按需单独查询状态，确认操作影响后再登录或停止连接，每次只改变一个条件。不要为读取账户而先下线。桌面用法见[桌面客户端](https://github.com/wide-sky-with-me/ysu_net/wiki/Desktop-Client)，异常按[排障页](https://github.com/wide-sky-with-me/ysu_net/wiki/Troubleshooting)分流，反馈前先[脱敏](https://github.com/wide-sky-with-me/ysu_net/wiki/Privacy-and-Reporting)。
