@@ -2,7 +2,7 @@
 
 [返回导航](https://github.com/wide-sky-with-me/ysu_net/wiki/Home) · [快速开始](https://github.com/wide-sky-with-me/ysu_net/wiki/Quick-Start) · [命令行速查](https://github.com/wide-sky-with-me/ysu_net/wiki/CLI-Reference) · [常见问题排障](https://github.com/wide-sky-with-me/ysu_net/wiki/Troubleshooting)
 
-桌面客户端基于 Tauri 2 + Rust 原生构建，在 Windows、Linux 与 macOS 上提供一致的界面与后台守护体验，支持快捷键 `Ctrl+1` 至 `Ctrl+6` 快速切换页面。
+桌面客户端基于 Tauri 2 + Svelte 5 + Rust 原生构建，在 Windows、Linux 与 macOS 上提供统一的圆润卡片界面、状态感知柔光、弹性微交互动效与后台守护体验，支持快捷键 `Ctrl+1` 至 `Ctrl+6` 快速切换页面。
 
 ![桌面客户端连接页浅色界面](https://raw.githubusercontent.com/wide-sky-with-me/ysu_net/main/docs/screenshots/desktop-connection-light.png)
 
